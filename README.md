@@ -23,4 +23,4 @@ A radar for AI news. A few agents read the sources every day, link the topics to
 
 [chaimagharbi.com](https://chaimagharbi.com) · [LinkedIn](https://linkedin.com/in/chaima-gharbi-b22025271) · Chaima.GH6602@gmail.com
 
-The cat in my site's logo is there because I love cats. That's the whole reason. 🐱
+PS: The cat in my site's logo is there because I love cats. That's the whole reason. 🐱
