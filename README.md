@@ -17,7 +17,7 @@ A radar for AI news. A few agents read the sources every day, link the topics to
 
 ### ✍️ Latest post
 
-<!-- BLOG-POST-LIST:START -->[MCP dropped sessions. My debugging tool didn&#39;t.](https://chaimagharbi.com/writing/stateless-mcp-server/?utm_source=github): I wanted to prove my MCP server works without sessions. The proof took an old download, a hidden setting and two copies of the server.
+<!-- BLOG-POST-LIST:START --><a href="https://chaimagharbi.com/writing/stateless-mcp-server/?utm_source=github">MCP dropped sessions. My debugging tool didn&#39;t.</a>: I wanted to prove my MCP server works without sessions. The proof took an old download, a hidden setting and two copies of the server.
 <!-- BLOG-POST-LIST:END -->
 
 ### 📬 Find me
