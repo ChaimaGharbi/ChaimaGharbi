@@ -17,6 +17,6 @@ jobs:
         with:
           feed_list: "https://chaimagharbi.com/rss.xml"
           max_post_count: 1
-          template: "[$title]($url?utm_source=github): $description$newline"
+          template: '<a href="$url?utm_source=github">$title</a>: $description$newline'
           enable_keepalive: false
           commit_message: "update latest post"
