@@ -17,7 +17,8 @@ A radar for AI news. A few agents read the sources every day, link the topics to
 
 ### ✍️ Latest post
 
-[My data source changed its format and didn't tell anyone](https://chaimagharbi.com/writing/data-source-changed-format/): my disk grew too fast, and that's how I found out. And why my pipeline didn't break.
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 
 ### 📬 Find me
 
